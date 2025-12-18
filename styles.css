@@ -1,0 +1,60 @@
+/* .attribution { font-size: 11px; text-align: center; }
+    .attribution a { color: hsl(228, 45%, 44%); } */
+
+/* body {
+        background-color: black;
+    } */
+
+    body {
+        background-color: #D6E1f0
+    }
+
+main {
+  display: flex;
+  /* border: 3px solid black; */
+  height: 100vh;
+  justify-content: center;
+  align-items: center; 
+  /* background-color: aqua; */
+}
+.container {
+    /* margin-top: 1.5rem; */
+  /* display: flex; */
+  /* flex-direction: column; */
+   /* border: 1x solid blue;  */
+  width: 300px;
+  background-color: hsl(0, 0%, 100%);
+  align-items: center;
+  border-radius: 15px;
+  padding: 10px;
+ 
+}
+.qr-container {
+    /* margin-top: 3rem; */
+  /* border: 1px solid black; */
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.qr-container img {
+  width: 100%;
+  /* border: 3px solid black; */
+  border-radius: 10px;
+}
+
+/* .text-container {
+   border: 3px solid red;
+}  */
+.strong-text {
+  /* border: 3px solid black; */
+  font-weight: bold;
+font-size: 24px;
+ text-align: center;
+   font-family: 'Outfit', sans-serif;
+}
+.light-text {
+  /* border: 3px solid yellow; */
+  font-size: 17px;
+  font-family: 'Outfit', sans-serif;
+   text-align: center;
+}
